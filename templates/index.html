@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Titanic Survival Prediction</title>
+</head>
+<body>
+    <h2>Titanic Survival Prediction</h2>
+    <form action="/predict" method="post">
+        PassengerId: <input type="number" name="PassengerId"><br><br>
+        Pclass (1/2/3): <input type="number" name="Pclass"><br><br>
+        Sex (0=Female,1=Male): <input type="number" name="Sex"><br><br>
+        Age: <input type="number" step="0.1" name="Age"><br><br>
+        SibSp: <input type="number" name="SibSp"><br><br>
+        Parch: <input type="number" name="Parch"><br><br>
+        Fare: <input type="number" step="0.01" name="Fare"><br><br>
+        Embarked (0=C,1=Q,2=S): <input type="number" name="Embarked"><br><br>
+        <input type="submit" value="Predict">
+    </form>
+    <h3>{{ prediction_text }}</h3>
+</body>
+</html>
